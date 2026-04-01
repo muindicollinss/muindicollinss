@@ -47,7 +47,6 @@ Performed pivot table and scatter plot analysis on a Jumia product dataset, unco
 
 ## 📬 Connect With Me
 
-- 🔗 LinkedIn: *coming soon*
 - 📧 Email: *ndambuki901@gmail.com*
 
 
