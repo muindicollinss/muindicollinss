@@ -1,4 +1,4 @@
-# Hi, I'm Collins 👋
+# Hi There 👋
 
 I'm a data analyst based in **Nairobi, Kenya**. I turn raw data into clear, actionable insights whether that's through interactive dashboards, statistical analysis, or clean, reproducible Python pipelines.
 
